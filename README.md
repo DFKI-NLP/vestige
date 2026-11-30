@@ -79,5 +79,19 @@ The blueprint step uses JSON mode. This setup runs locally without Azure
 credentials.
 
 ## Cite
+Current version on arXiv, accepted at EACL 2027 main: https://arxiv.org/abs/2611.37235
 
-TBA
+@inproceedings{otto_vestige_2027_eacl,
+  title     = {{VESTIGE}: What De-identification Leaves Behind in
+               Multilingual Healthcare Communication},
+  author    = {Otto, Christoph and Meyer, Antonin and Czehmann, Vera and
+               Le Cauchois, Matthieu and Lutun, Ad{\`e}le and
+               Kersting, Katharina and Eberle, Elisabeth and
+               M{\"o}ller, Sebastian and Raithel, Lisa},
+  booktitle = {Proceedings of the 20th Conference of the European Chapter of
+               the Association for Computational Linguistics
+               (Volume 1: Long Papers)},
+  year      = {2027},
+  address   = {Athens, Greece},
+  publisher = {Association for Computational Linguistics}
+}
