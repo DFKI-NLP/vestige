@@ -80,7 +80,7 @@ credentials.
 
 ## Cite
 Current version on arXiv, accepted at EACL 2027 main: https://arxiv.org/abs/2611.37235
-
+```tex
 @inproceedings{otto_vestige_2027_eacl,
   title     = {{VESTIGE}: What De-identification Leaves Behind in
                Multilingual Healthcare Communication},
@@ -95,3 +95,4 @@ Current version on arXiv, accepted at EACL 2027 main: https://arxiv.org/abs/2611
   address   = {Athens, Greece},
   publisher = {Association for Computational Linguistics}
 }
+```
